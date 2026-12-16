@@ -142,6 +142,3 @@ Afterwards, check for leftover ECR repositories, EBS volumes and log groups.
 - Add monitoring with Prometheus and Grafana.
 - Pin the `cloudflared` image version and keep its manifest in Git.
 
-## License
-
-See [LICENSE](./LICENSE). Original copyright and attribution notices are retained.
