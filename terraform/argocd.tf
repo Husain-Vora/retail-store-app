@@ -20,9 +20,9 @@ resource "helm_release" "argocd" {
   namespace        = var.argocd_namespace
   create_namespace = true
 
-  repository = "https://argoproj.github.io/argo-helm"
-  chart      = "argo-cd"
-  version    = var.argocd_chart_version
+  # repository = "https://argoproj.github.io/argo-helm"
+  chart = "${path.module}/charts/argo-cd-5.51.6.tgz"
+  # version    = var.argocd_chart_version
 
   # ArgoCD configuration values
   values = [
@@ -40,7 +40,7 @@ resource "helm_release" "argocd" {
           "--insecure"
         ]
       }
-      
+
       # Controller configuration
       controller = {
         resources = {
@@ -54,7 +54,7 @@ resource "helm_release" "argocd" {
           }
         }
       }
-      
+
       # Repo server configuration
       repoServer = {
         resources = {
@@ -68,7 +68,7 @@ resource "helm_release" "argocd" {
           }
         }
       }
-      
+
       # Redis configuration
       redis = {
         resources = {
