@@ -6,7 +6,7 @@ replicaCount: 1
 image:
   repository: 883075861177.dkr.ecr.ap-southeast-2.amazonaws.com/retail-store-ui
   pullPolicy: Always
-  tag: "f3e920e"
+  tag: "1f95779"
 imagePullSecrets:
   - name: regcred
 nameOverride: ""
