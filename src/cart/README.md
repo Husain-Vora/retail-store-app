@@ -2,7 +2,6 @@
 
 <!-- GitOps Test: Multi-service deploy test - Cart -->
 <!-- Test Commit -->
-<!-- Test Commit -->
 
 | Language | Persistence     |
 | -------- | --------------- |
