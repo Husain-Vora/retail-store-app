@@ -9,7 +9,7 @@ spec:
   project: retail-store
   source:
     repoURL: https://github.com/Husain-Vora/retail-store-app
-    targetRevision: gitops
+    targetRevision: main
     path: src/ui/chart
     helm:
       valueFiles:
