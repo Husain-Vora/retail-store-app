@@ -4,9 +4,9 @@
 
 replicaCount: 1
 image:
-  repository: public.ecr.aws/aws-containers/retail-store-sample-catalog
+  repository: 883075861177.dkr.ecr.ap-southeast-2.amazonaws.com/retail-store-catalog
   pullPolicy: Always
-  tag: "1.2.2"
+  tag: "ccbb6f3"
 imagePullSecrets:
   - name: regcred
 nameOverride: ""
